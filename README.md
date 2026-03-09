@@ -1,4 +1,12 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Pranay Reddy — Developer Portfolio
+
+Modern, engineering-focused portfolio built with **React (Next.js App Router)**, **Tailwind CSS**, and **Framer Motion**.
+
+### Key pages
+- `/`: single-page portfolio (sections + interactive diagrams)
+- `/projects`: project case studies
+- `/notes`: system design notes
+- `/resume`: resume download route (expects `public/resume.pdf`)
 
 ## Getting Started
 
@@ -6,28 +14,27 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Customize content
+- **Links + projects + tech stack**: `src/lib/site.ts`
+- **Home page**: `src/app/page.tsx`
+- **SEO metadata**: `src/app/layout.tsx`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Resume download
+Place your PDF at:
+- `public/resume.pdf`
 
-## Learn More
+### Site URL (SEO + sitemap)
+Set the deployment URL for correct canonical/sitemap links:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+You can add this in Vercel Project Settings → Environment Variables.
 
 ## Deploy on Vercel
 

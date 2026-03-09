@@ -2,25 +2,98 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --background-2: #ffffff;
+  --foreground: #080d18;
+  --muted: #334155;
+  --surface-1: #f8fafc;
+  --surface-2: #f1f3f5;
+  --surface-3: #eef0f3;
+  --border: rgba(15, 23, 42, 0.18);
+  --border-2: rgba(15, 23, 42, 0.26);
+  --shadow: rgba(15, 23, 42, 0.12);
+  --shadow-2: rgba(15, 23, 42, 0.08);
+  --ring: rgba(15, 23, 42, 0.20);
+
+  /* Keep accents for subtle highlights (not gradient-heavy) */
+  --accent: #111827;
+  --accent-2: #111827;
+  --accent-3: #111827;
+  --accent-4: #111827;
+
+  --grad-hero: none;
+  --grad-border: none;
+  --grad-soft: none;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-2: var(--background-2);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-2: var(--border-2);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-3: var(--accent-3);
+  --color-accent-4: var(--accent-4);
+  --color-ring: var(--ring);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.18);
+}
+
+/* Scroll-reveal (Apple-like section entrance) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  will-change: opacity, transform;
+}
+
+.mesh-bg {
+  background-image: none;
+}
+
+.grid-overlay {
+  background-image: none;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

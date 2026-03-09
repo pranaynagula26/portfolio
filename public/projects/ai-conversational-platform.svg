@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" rx="48" fill="#FBFBFC"/>
+  <g opacity="0.9">
+    <path d="M170 220C170 186.863 196.863 160 230 160H520C553.137 160 580 186.863 580 220V430C580 463.137 553.137 490 520 490H230C196.863 490 170 463.137 170 430V220Z" stroke="rgba(15,23,42,0.16)" stroke-width="2"/>
+    <path d="M650 240C650 208.967 675.967 183 707 183H1020C1051.03 183 1077 208.967 1077 240V390C1077 421.033 1051.03 447 1020 447H707C675.967 447 650 421.033 650 390V240Z" stroke="rgba(15,23,42,0.16)" stroke-width="2"/>
+    <path d="M650 520C650 488.967 675.967 463 707 463H1020C1051.03 463 1077 488.967 1077 520V640C1077 671.033 1051.03 697 1020 697H707C675.967 697 650 671.033 650 640V520Z" stroke="rgba(15,23,42,0.16)" stroke-width="2"/>
+
+    <path d="M270 250H480" stroke="rgba(15,23,42,0.14)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M270 295H430" stroke="rgba(15,23,42,0.10)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M270 340H470" stroke="rgba(15,23,42,0.10)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M270 385H410" stroke="rgba(15,23,42,0.10)" stroke-width="10" stroke-linecap="round"/>
+
+    <g>
+      <circle cx="740" cy="275" r="18" fill="#0F172A" opacity="0.08"/>
+      <path d="M770 275H960" stroke="rgba(15,23,42,0.14)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M770 315H910" stroke="rgba(15,23,42,0.10)" stroke-width="10" stroke-linecap="round"/>
+    </g>
+
+    <g>
+      <circle cx="740" cy="555" r="18" fill="#0F172A" opacity="0.08"/>
+      <path d="M770 555H965" stroke="rgba(15,23,42,0.14)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M770 595H905" stroke="rgba(15,23,42,0.10)" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- flow -->
+  <path d="M580 325C618 325 615 315 650 315" stroke="rgba(15,23,42,0.18)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M610 325L598 318" stroke="rgba(15,23,42,0.18)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M610 325L598 332" stroke="rgba(15,23,42,0.18)" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M860 447C860 468 860 477 860 463C860 477 860 496 860 520" stroke="rgba(15,23,42,0.18)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- subtle accent -->
+  <circle cx="218" cy="205" r="10" fill="#0F172A" opacity="0.10"/>
+  <circle cx="708" cy="230" r="10" fill="#0F172A" opacity="0.10"/>
+  <circle cx="708" cy="510" r="10" fill="#0F172A" opacity="0.10"/>
+
+  <text x="210" y="130" fill="#0F172A" opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28">Chat / Voice</text>
+  <text x="690" y="155" fill="#0F172A" opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28">NLP + Intent</text>
+  <text x="690" y="435" fill="#0F172A" opacity="0.55" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28">RAG + APIs</text>
+</svg>
+
